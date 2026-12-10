@@ -51,5 +51,5 @@ curl -vk --resolve wisecow.local:8443:127.0.0.1 https://wisecow.local:8443
 The key and certificate are git-ignored and never committed.
 
 ## Screenshots
-![Pipeline](screenshots/actions.png)
+![Pipeline](screenshots/action.png)
 ![TLS](screenshots/tls.png)
